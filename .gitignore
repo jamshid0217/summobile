@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+token.txt
+face.key
+*.db
+*.db-wal
+*.db-shm
+*.restore
+*.before_restore
+backups/
+tunnel_url.txt
+tunnel.log
+cloudflared*

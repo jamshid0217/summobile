@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: davomat-bot
+    runtime: python
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt && pip install --no-deps face_recognition
+    startCommand: python bot_tayyor.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: BOT_TOKEN
+        sync: false
+      - key: FACE_KEY
+        sync: false

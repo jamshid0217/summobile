@@ -1,0 +1,11 @@
+aiogram>=3.4,<4
+openpyxl
+tzdata
+setuptools<81
+cryptography
+numpy
+opencv-python-headless
+Pillow
+Click
+dlib-bin
+face_recognition_models
